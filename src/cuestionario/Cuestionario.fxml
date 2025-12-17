@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+
+<?import botonpersonalizado.BotonPersonalizado?>
+<?import checkboxpersonalizado.CheckBoxPersonalizado?>
+<?import radiopersonalizado.RadioPersonalizado?>
+<?import togglepersonalizado.TogglePersonalizado?>
+<?import barraprogresopersonalizada.BarraProgresoPersonalizada?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="cuestionario.CuestionarioController"
+      alignment="CENTER"
+      spacing="12"
+      prefWidth="380"
+      prefHeight="420">
+
+    <Label text="Cuestionario JavaFX"
+           style="-fx-font-size: 18px; -fx-font-weight: bold;" />
+
+    <!-- Barra de progreso -->
+    <BarraProgresoPersonalizada fx:id="progressBar" />
+
+    <!-- Pregunta radio -->
+    <Label text="¿Qué lenguaje usa JavaFX?" />
+    <RadioPersonalizado fx:id="radioJava" text="Java" />
+    <RadioPersonalizado fx:id="radioPython" text="Python" />
+
+    <!-- Pregunta checkbox -->
+    <Label text="Selecciona componentes JavaFX:" />
+    <CheckBoxPersonalizado fx:id="checkButton" text="Button" />
+    <CheckBoxPersonalizado fx:id="checkConsole" text="Console" />
+
+    <!-- Toggle -->
+    <TogglePersonalizado fx:id="confirmToggle"
+                  text="Confirmar respuestas" />
+
+    <!-- Botón -->
+    <BotonPersonalizado fx:id="sendButton"
+                  text="Enviar"
+                  onAction="#enviar" />
+
+</VBox>
